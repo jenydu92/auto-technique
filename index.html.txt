@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Auto-Technique - Contrôle Technique à Nanterre</title>
+
+<style>
+
+:root{
+    --rouge:#d71920;
+    --rouge-hover:#b81419;
+    --noir:#111111;
+    --blanc:#ffffff;
+    --gris:#f5f5f5;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:var(--gris);
+    color:var(--noir);
+    line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+    background:white;
+    padding:15px 30px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    height:70px;
+}
+
+/* PHOTO DE COUVERTURE */
+
+.hero{
+    height:500px;
+    overflow:hidden;
+    position:relative;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.35);
+}
+
+/* INFOS */
+
+.infos{
+    background:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.infos h1{
+    color:var(--rouge);
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.sous-titre{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.horaires{
+    font-size:1.1rem;
+    line-height:2;
+}
+
+/* SECTIONS */
+
+.section{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.section h2{
+    text-align:center;
+    color:var(--rouge);
+    margin-bottom:30px;
+    font-size:2rem;
+}
+
+/* TARIFS */
+
+.tarifs{
+    width:100%;
+    max-width:700px;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tarifs th{
+    background:var(--rouge);
+    color:white;
+    padding:18px;
+}
+
+.tarifs td{
+    padding:18px;
+    border-bottom:1px solid #e5e5e5;
+    text-align:center;
+    font-size:1.1rem;
+}
+
+.tarifs tr:last-child td{
+    border-bottom:none;
+}
+
+/* BOUTONS */
+
+.boutons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    background:var(--rouge);
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:var(--rouge-hover);
+    transform:translateY(-2px);
+}
+
+/* FOOTER */
+
+footer{
+    background:var(--noir);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer p{
+    margin:5px 0;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .hero{
+        height:300px;
+    }
+
+    .infos h1{
+        font-size:2rem;
+    }
+
+    .logo{
+        height:55px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo-autovision.png" alt="Autovision" class="logo">
+</header>
+
+<section class="hero">
+    <img src="centre.jpg" alt="Centre Auto-Technique Nanterre">
+    <div class="overlay"></div>
+</section>
+
+<section class="infos">
+
+    <h1>AUTO-TECHNIQUE</h1>
+
+    <p class="sous-titre">
+        Centre de Contrôle Technique affilié Autovision
+    </p>
+
+    <div class="horaires">
+
+        <p><strong>Horaires d'ouverture</strong></p>
+
+        <p>
+            Lundi au Vendredi : 8h30 - 18h30
+        </p>
+
+        <p>
+            Samedi : 8h30 - 14h00
+        </p>
+
+        <br>
+
+        <p>
+            115 Avenue Georges Clémenceau<br>
+            92000 Nanterre
+        </p>
+
+        <p>
+            ☎ 01 47 24 28 34
+        </p>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>Tarifs Contrôle Technique</h2>
+
+    <table class="tarifs">
+
+        <thead>
+            <tr>
+                <th>Catégorie</th>
+                <th>Tarif</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>ES</td>
+                <td>80 €</td>
+            </tr>
+
+            <tr>
+                <td>GO</td>
+                <td>85 €</td>
+            </tr>
+
+            <tr>
+                <td>EH</td>
+                <td>85 €</td>
+            </tr>
+
+            <tr>
+                <td>EE</td>
+                <td>100 €</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<section class="section">
+
+    <h2>Accès rapide</h2>
+
+    <div class="boutons">
+
+        <a
+        href="https://www.controle-cesari-nanterre.fr/1166-Nanterre/rendez-vous"
+        target="_blank"
+        class="btn">
+            Réserver un contrôle
+        </a>
+
+        <a
+        href="tel:+33147242834"
+        class="btn">
+            Appeler le centre
+        </a>
+
+        <a
+        href="https://maps.google.com/?q=115+Avenue+Georges+Clemenceau+92000+Nanterre"
+        target="_blank"
+        class="btn">
+            Itinéraire
+        </a>
+
+        <a
+        href="#"
+        target="_blank"
+        class="btn">
+            Facebook / Instagram
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p><strong>Auto-Technique</strong></p>
+
+    <p>
+        115 Avenue Georges Clémenceau
+        92000 Nanterre
+    </p>
+
+    <p>
+        01 47 24 28 34
+    </p>
+
+    <p>
+        © 2026 Auto-Technique - Tous droits réservés
+    </p>
+
+</footer>
+
+</body>
+</html>
